@@ -3,7 +3,7 @@
 ![Contenido Taller 1](https://raw.githubusercontent.com/IngSwEspec2030/CapturaCognitiva/master/DOCUMENTOS/IMAGENES/CONTENIDO%20TALLER%20UNO.png)
 
 1. Propuesta del proyecto [[CANVAS](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/CANVAS)]
-2. Equipo de trabajo [FALTA]
+2. Equipo de trabajo [[EQUIPO](https://github.com/IngSwEspec2030/CapturaCognitiva/wiki)]
 3. Riesgos positivos y negativos identificados [[RIESGOS](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/RIESGOS)]
 4. WBS - Plan de trabajo [[EDT](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/EDT)]
 5. Requisitos funcionales y no funcionales.
