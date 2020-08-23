@@ -1,0 +1,13 @@
+## La entrega consta de los siguientes artefactos:
+
+![Contenido Taller 1](https://raw.githubusercontent.com/IngSwEspec2030/CapturaCognitiva/master/DOCUMENTOS/IMAGENES/CONTENIDO%20TALLER%20UNO.png)
+
+1. Propuesta del proyecto [[CANVAS](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/CANVAS)]
+2. Equipo de trabajo [FALTA]
+3. Riesgos positivos y negativos identificados [[RIESGOS](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/RIESGOS)]
+4. WBS - Plan de trabajo [[EDT](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/EDT)]
+5. Requisitos funcionales y no funcionales. [FALTA]
+6. Mockups. [FALTA]
+7. Estimación total del esfuerzo. [FALTA]
+8. Estimación de costos. [[COSTOS](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/COSTOS)]
+9. Reporte Gerencial. [FALTA]
