@@ -6,7 +6,8 @@
 2. Equipo de trabajo [FALTA]
 3. Riesgos positivos y negativos identificados [[RIESGOS](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/RIESGOS)]
 4. WBS - Plan de trabajo [[EDT](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/EDT)]
-5. Requisitos funcionales y no funcionales. [FALTA]
+5. Requisitos funcionales y no funcionales.
+   * [BACKLOG - HISTORIAS DE USUARIO](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/HISTORIAS%20DE%20USUARIO)
 6. Mockups. [FALTA]
 7. Estimación total del esfuerzo. [FALTA]
 8. Estimación de costos. [[COSTOS](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/COSTOS)]
