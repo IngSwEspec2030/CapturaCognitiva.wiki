@@ -9,6 +9,6 @@
 5. Requisitos funcionales y no funcionales.
    * [BACKLOG - HISTORIAS DE USUARIO](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/HISTORIAS%20DE%20USUARIO)
 6. Mockups. [[VER](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/MOCKUPS)]
-7. Estimación total del esfuerzo. [FALTA]
+7. Estimación total del esfuerzo. [VER](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/HISTORIAS%20DE%20USUARIO/ESTIMACION_ESFUERZO)
 8. Estimación de costos. [[COSTOS](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/COSTOS)]
-9. Reporte Gerencial. [FALTA]
+9. Reporte Gerencial. [VER](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/REPORTES/GERENCIALES)
