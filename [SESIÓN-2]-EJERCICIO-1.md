@@ -2,7 +2,7 @@
 
 ![Contenido Ejercicio 1](https://raw.githubusercontent.com/IngSwEspec2030/CapturaCognitiva/master/DOCUMENTOS/IMAGENES/%5BSESION%202%5D%20EJERCICIO%201.png)
 
-1. Definición de recursos FALTA
+1. [DEFINICIÓN DE RECURSOS](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/RECURSOS_HUMANOS)
 2. [CRONOGRAMA](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/CRONOGRAMA)
 3. [COSTOS](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/COSTOS)
 4. [RIESGOS](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/RIESGOS)
