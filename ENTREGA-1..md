@@ -12,3 +12,9 @@
 7. Estimación total del esfuerzo. [VER](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/HISTORIAS%20DE%20USUARIO/ESTIMACION_ESFUERZO)
 8. Estimación de costos. [[COSTOS](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/COSTOS)]
 9. Reporte Gerencial. [[VER](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/REPORTES/GERENCIALES)]
+
+***
+
+ADICIONALES A LOS REQUERIDOS:
+
+ACTAS DE REUNIÓN [[ACTA_004](https://github.com/IngSwEspec2030/CapturaCognitiva/blob/master/DOCUMENTOS/ACTAS_REUNION/ACTA%20DE%20REUNION%20%5B004_20-08-2020%5D.docx), [ACTA_005](https://github.com/IngSwEspec2030/CapturaCognitiva/blob/master/DOCUMENTOS/ACTAS_REUNION/ACTA%20DE%20REUNION%20%5B005_22-08-2020%5D.docx), [ACTA_006](https://github.com/IngSwEspec2030/CapturaCognitiva/blob/master/DOCUMENTOS/ACTAS_REUNION/ACTA%20DE%20REUNION%20%5B006_24-08-2020%5D.docx)]
