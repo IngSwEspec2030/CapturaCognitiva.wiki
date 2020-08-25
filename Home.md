@@ -43,7 +43,7 @@
     - ![alt text](https://www.funcionpublica.gov.co/CCB_N_FOTO/M2937918/b81c7e4449cc914c0415dc781914fb939d8a67dc694c3e6df626067c02ca9440e2aa4e04f14a6f3de746568301280f460586f1d62b2d8839b6b6ff8256967dd5.png)
     - **Contacto:** germansilva@javeriana.edu.co
     Ingeniero de sistemas con 10 años de experiencia en desarrollo, levantamiento de requerimientos, coordinación de proyectos. Certificaciones SCRUM (Developer – Master)
-    - **Rol:** Supremo Líder
+    - **Rol:** Product Owner
     - **Responsabilidades:**
         - Coordinación y gestión del proyecto
         - Facilitador en la labor de los desarrolladores
