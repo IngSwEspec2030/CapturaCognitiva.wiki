@@ -1,6 +1,7 @@
 ## La entrega consta de los siguientes artefactos:
 
-[PRESENTACIÓN](https://github.com/IngSwEspec2030/CapturaCognitiva/blob/master/DOCUMENTOS/ENTREGAS/PRIMERA/PRESENTACION.pptx)
+* [PRESENTACIÓN](https://github.com/IngSwEspec2030/CapturaCognitiva/blob/master/DOCUMENTOS/ENTREGAS/PRIMERA/PRESENTACION.pptx)
+* [DOCUMENTO](https://github.com/IngSwEspec2030/CapturaCognitiva/blob/master/DOCUMENTOS/ENTREGAS/PRIMERA/ENTREGA1.docx)
 
 ![Contenido Taller 1](https://raw.githubusercontent.com/IngSwEspec2030/CapturaCognitiva/master/DOCUMENTOS/IMAGENES/CONTENIDO%20TALLER%20UNO.png)
 
