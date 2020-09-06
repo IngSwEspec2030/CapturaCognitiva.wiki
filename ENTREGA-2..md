@@ -13,6 +13,7 @@
 > * Servicio comunicación servicio cognitivo Amazon [[VER](https://github.com/Javeriana-Especializacion-AES-Ing-Soft/jav-eas-472-cognitive-service-mngr)] 
 > * Servicio administración guías [[VER](https://github.com/Javeriana-Especializacion-AES-Ing-Soft/jav-eas-472-guides-reader-mngr)]
 > * Servicio extracción información cognitiva [[VER](https://github.com/Javeriana-Especializacion-AES-Ing-Soft/jav-eas-472-cognitive-service-data-model)]
+> * Web Aplication [[VER](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/PortalNetCore/CapturaCognitiva)]
 
 ***
 
