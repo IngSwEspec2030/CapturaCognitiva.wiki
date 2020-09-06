@@ -3,7 +3,7 @@
 * [PRESENTACIÓN](https://github.com/IngSwEspec2030/CapturaCognitiva/blob/master/DOCUMENTOS/ENTREGAS/PRIMERA/PRESENTACION.pptx)
 * [DOCUMENTO](https://github.com/IngSwEspec2030/CapturaCognitiva/blob/master/DOCUMENTOS/ENTREGAS/PRIMERA/ENTREGA1.docx)
 
-![Contenido Taller 1](https://raw.githubusercontent.com/IngSwEspec2030/CapturaCognitiva/master/DOCUMENTOS/IMAGENES/ENTREGA 2.png)
+![Contenido Taller 1](https://github.com/IngSwEspec2030/CapturaCognitiva/blob/master/DOCUMENTOS/IMAGENES/ENTREGA%202.png)
 
 1. Propuesta del proyecto [[CANVAS](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/CANVAS)]
 2. Equipo de trabajo [[EQUIPO](https://github.com/IngSwEspec2030/CapturaCognitiva/wiki)]
