@@ -8,8 +8,9 @@
 2. Diagrama de clases [[VER](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/ARQUITECTURA/DIAGRAMAS/CLASES.svg)]
 3. Diagrama de componentes [[VER](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/ARQUITECTURA/DIAGRAMAS/COMPONENTES.svg)]
 4. Diagrama de despliegue [[VER](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/ARQUITECTURA/DIAGRAMAS/DESPLIEGUE.svg)]
-5. Reporte Gerencial. [[VER](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/REPORTES/GERENCIALES)]
-6. Código fuente actualizado
+5. Diagramas Entidad Relación [[VER](https://github.com/IngSwEspec2030/CapturaCognitiva/blob/master/DOCUMENTOS/ARQUITECTURA/DIAGRAMAS/EntidadRelacion.jpg)]
+6. Reporte Gerencial. [[VER](https://github.com/IngSwEspec2030/CapturaCognitiva/tree/master/DOCUMENTOS/REPORTES/GERENCIALES)]
+7. Código fuente actualizado
 > * Servicio comunicación servicio cognitivo Amazon [[VER](https://github.com/Javeriana-Especializacion-AES-Ing-Soft/jav-eas-472-cognitive-service-mngr)] 
 > * Servicio administración guías [[VER](https://github.com/Javeriana-Especializacion-AES-Ing-Soft/jav-eas-472-guides-reader-mngr)]
 > * Servicio extracción información cognitiva [[VER](https://github.com/Javeriana-Especializacion-AES-Ing-Soft/jav-eas-472-cognitive-service-data-model)]
